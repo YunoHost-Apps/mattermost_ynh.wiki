@@ -22,5 +22,5 @@ It can manage either a remote Mattermost server (using an admin token), or a loc
     ```
 3. Now you can run `mmctl` commands (with the full path). For instance, to list all registered users:
     ```shell
-    /var/www/mattermost/bin/mmctl user list
+    sudo --preserve-env /var/www/mattermost/bin/mmctl user list
     ```
