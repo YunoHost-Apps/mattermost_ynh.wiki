@@ -11,7 +11,7 @@ It can manage either a remote Mattermost server (using an admin token), or a loc
     ```shell
     sudo sed -i 's/"EnableLocalMode": false/"EnableLocalMode": true/g' /var/www/mattermost/config/config.json
     ```
-2. Restart the mattermost server:
+2. Restart the Mattermost server:
     ```shell
     sudo systemctl restart mattermost
     ```
