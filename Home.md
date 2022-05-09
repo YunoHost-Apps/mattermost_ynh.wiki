@@ -1,6 +1,6 @@
 Welcome to the `mattermost_ynh` wiki! Here are some tips about advanced `Mattermost` usage.
 
-# 1. Using `mmctl`
+# 1. Using `mmctl` on a Yunohost instance
 
 `mmctl` is the command-line tool to interact with a Mattermost installation. It can manage channels, teams, users, etc. (➡️ [Documentation](https://docs.mattermost.com/manage/mmctl-command-line-tool.html).
 
