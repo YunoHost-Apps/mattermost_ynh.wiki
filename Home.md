@@ -2,10 +2,13 @@ Welcome to the `mattermost_ynh` wiki! Here are some tips about advanced `Matterm
 
 # 1. Using `mmctl` on a YunoHost instance
 
-`mmctl` is the command-line tool to interact with a Mattermost installation. It can manage channels, teams, users, etc. (➡️ [Documentation](https://docs.mattermost.com/manage/mmctl-command-line-tool.html).
+`mmctl` is the command-line tool to interact with a Mattermost installation. It can manage channels, teams, users, etc. (➡️ [mmctl Documentation](https://docs.mattermost.com/manage/mmctl-command-line-tool.html)).
 
-It can manage either a remote Mattermost server (using an admin token), or a local Mattermost server (using the [local mode](https://docs.mattermost.com/configure/configuration-settings.html#enable-local-mode)). Usually the easiest way to use `mmctl` is to enable local mode.
+It can manage either:
+- a remote Mattermost server (using an admin token),
+- or a local Mattermost server (using the [local mode](https://docs.mattermost.com/configure/configuration-settings.html#enable-local-mode)).
 
+Usually the easiest way to use `mmctl` is to enable local mode.
 
 1. Edit Mattermost's `config.json` file, and set `EnableLocalMode` to `"true"`:
     ```shell
