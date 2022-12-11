@@ -14,6 +14,8 @@ Usually the easiest way to use `mmctl` is to enable local mode.
     ```shell
     sudo sed -i 's/"EnableLocalMode": false/"EnableLocalMode": true/g' /var/www/mattermost/config/config.json
     ```
+    In addition as of version `7.2.0~ynh1` to solve the following error `Error: socket file "/var/run/mattermost/mattermost_local.socket" doesn't exists, please check the server configuration for local mode`, the parameter `LocalModeSocketLocation` has to be modified to `"/var/run/mattermost/mattermost_local.socket"`.
+
 2. Restart the Mattermost server:
     ```shell
     sudo systemctl restart mattermost
