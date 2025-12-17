@@ -1,6 +1,6 @@
 Welcome to the `mattermost_ynh` wiki! Here are some tips about advanced `Mattermost` usage.
 
-# 1. Using `mmctl` on a YunoHost instance
+## 1. Using `mmctl` on a YunoHost instance
 
 `mmctl` is the command-line tool to interact with a Mattermost installation. It can manage channels, teams, users, etc. (➡️ [mmctl Documentation](https://docs.mattermost.com/manage/mmctl-command-line-tool.html)).
 
@@ -29,3 +29,17 @@ Usually the easiest way to use `mmctl` is to enable local mode.
     ```shell
     sudo --preserve-env /var/www/mattermost/bin/mmctl user list
     ```
+
+## 2. Change Mattermost edition (Team / Enterprise)
+
+From Enterprise to Team 
+
+```shell
+sudo yunohost app setting mattermost version --value "Team"
+```
+```shell
+sudo yunohost app setting mattermost version --value "Enterprise"
+```
+Then upgrade the app (in command line or in the webapp).
+
+The edition should be visible in the Mattermost header. It can also be visible in System Console.
