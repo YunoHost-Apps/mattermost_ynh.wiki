@@ -37,6 +37,8 @@ From Enterprise to Team
 ```shell
 sudo yunohost app setting mattermost version --value "Team"
 ```
+From Team to Enterprise
+
 ```shell
 sudo yunohost app setting mattermost version --value "Enterprise"
 ```
